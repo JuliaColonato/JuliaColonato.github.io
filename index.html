@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Júlia Colonato Portfólio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE portfólio pessoal, sóbrio, a imagem em primeiro lugar
+   IDEA folha de contato: quadros 3:2 numerados, prontos para receber fotos
+   PICTURE grade de quadros dos trabalhos logo abaixo do nome
+   COLOUR branco, quase-preto, cinza neutro, um vermelho de luz de laboratório só nos detalhes
+   TYPE Inter Tight 600 + Inter
+   LAYOUT nome e função no alto, grade de quadros em largura total; no celular, uma coluna */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e0e0e);--ink:light-dark(#111111,#f2f2f2);--soft:light-dark(#6b6b6b,#a3a3a3);--line:light-dark(#e6e6e6,#262626);--tint:light-dark(#f5f5f4,#171717);--red:light-dark(#c8102e,#ff4d5e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;font-weight:600;letter-spacing:-.02em;line-height:1.05;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,3.4vw,40px)}
+a{color:inherit}
+.band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.proj{display:none;min-height:70vh}
+.proj.on{display:block}
+body.inproj .home{display:none}
+.back{display:inline-flex;align-items:center;min-height:44px;margin:0 0 20px;font-size:15px;font-weight:500;text-decoration:none;color:inherit;opacity:.8}
+.back:hover,.back:focus-visible{opacity:1;text-decoration:underline;text-underline-offset:4px}
+.pnav{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 24px;margin-top:48px;padding-top:20px;border-top:1px solid color-mix(in srgb,currentColor 25%,transparent)}
+.pnav a{display:inline-flex;flex-direction:column;min-height:44px;text-decoration:none;color:inherit;max-width:48%}
+.pnav a span{font-size:13px;opacity:.7}
+.pnav a b{font-family:"Inter Tight",sans-serif;font-weight:600;font-size:19px;letter-spacing:-.01em}
+.pnav a.nx{text-align:right;margin-left:auto}
+.pnav a:hover b,.pnav a:focus-visible b{text-decoration:underline;text-underline-offset:4px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 24px;padding:14px max(5vw,16px)}
+nav .mark{font-family:"Inter Tight",sans-serif;font-weight:600;font-size:17px;text-decoration:none}
+nav ul{display:flex;flex-wrap:wrap;gap:4px 22px;list-style:none;margin:0;padding:0}
+nav ul a{text-decoration:none;font-size:15px;color:var(--soft);padding:6px 0;display:inline-block}
+nav ul a:hover,nav ul a:focus-visible{color:var(--ink)}
+</style>
+<nav aria-label="Seções"><div class="wrap">
+  <a class="mark" href="#inicio">Júlia Colonato</a>
+  <ul>
+    <li><a href="#trabalhos">Trabalhos</a></li>
+    <li><a href="#experiencia">Experiência</a></li>
+    <li><a href="#sobre">Sobre</a></li>
+    <li><a href="#contato">Contato</a></li>
+  </ul>
+</div></nav>
+
+<style>
+.hero{padding-bottom:clamp(24px,3vw,40px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:16px 48px;align-items:end}
+.hero h1{font-size:clamp(46px,7.6vw,104px);letter-spacing:-.035em;line-height:.98}
+.hero .side{padding-bottom:8px}
+.hero .role{font-size:clamp(18px,1.8vw,21px);margin:0 0 10px}
+.hero .bio{margin:0 0 20px;color:var(--soft);max-width:32em}
+.links{display:flex;flex-wrap:wrap;gap:8px 20px}
+.links a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;font-weight:500;border-bottom:1px solid currentColor;padding-top:2px}
+.links a:hover,.links a:focus-visible{color:var(--red)}
+@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="band hero home" id="inicio"><div class="wrap">
+  <h1>Júlia Parra Colonato</h1>
+  <div class="side">
+    <p class="role">Direção de fotografia, operação de câmera, direção de arte e figurino</p>
+    <p class="bio">Graduação em Audiovisual pelo Centro Universitário Senac (2026)</p>
+    <div class="links">
+      <a href="mailto:jpcolonato@gmail.com">jpcolonato@gmail.com</a>
+      <a href="https://www.linkedin.com/in/j%C3%BAlia-parra-colonato" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+</div></header>
+
+<style>
+#trabalhos{padding-top:0}
+.filter{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 24px;padding:0;list-style:none}
+.filter button{font:inherit;font-size:15px;min-height:44px;padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--soft);cursor:pointer}
+.filter button:hover{color:var(--ink);border-color:var(--soft)}
+.filter button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.filter button:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.sheet{display:flex;flex-wrap:wrap;gap:32px 20px;align-items:flex-start}
+.work{margin:0}
+.work>a{display:block;text-decoration:none;color:inherit}
+.work>a:focus-visible{outline:2px solid var(--red);outline-offset:4px}
+.work .frame img{transition:transform .5s ease}
+.work>a:hover .frame img{transform:scale(1.03)}
+.work .more{display:inline-block;margin-top:8px;font-size:15px;font-weight:500;border-bottom:1px solid currentColor}
+.work>a:hover .more{color:var(--red)}
+.dest{margin-bottom:20px}
+.frame{position:relative;background:var(--tint);overflow:hidden}
+.frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.frame .t{position:absolute;left:16px;bottom:14px;right:16px;font-family:"Inter Tight",sans-serif;font-weight:600;font-size:clamp(20px,2vw,26px);letter-spacing:-.02em;line-height:1.1;color:var(--soft)}
+.frame .n{position:absolute;top:12px;left:16px;font-size:13px;color:var(--soft);font-variant-numeric:tabular-nums}
+.frame .n::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--red);margin-right:7px;vertical-align:1px}
+.work figcaption{padding-top:12px}
+.work h3{font-size:18px;letter-spacing:-.01em}
+.work .meta{margin:2px 0 0;font-size:14px;color:var(--soft)}
+.work .roles{margin:6px 0 0;font-size:15px}
+.work .roles b{font-weight:500;color:var(--red)}
+.work .d{margin:6px 0 0;font-size:15px;color:var(--soft)}
+.work[hidden]{display:none}
+.ph{margin:6px 0 0;font-size:13px;color:var(--soft)}
+.work .cr{margin:6px 0 0;font-size:14px;color:var(--soft)}
+.vids{display:flex;flex-wrap:wrap;gap:4px 18px;margin:8px 0 0}
+.vids a{display:inline-flex;align-items:center;gap:6px;min-height:44px;font-size:15px;font-weight:500;text-decoration:none;border-bottom:1px solid currentColor}
+.vids a::before{content:"";width:0;height:0;border-left:8px solid var(--red);border-top:5px solid transparent;border-bottom:5px solid transparent}
+.vids a:hover,.vids a:focus-visible{color:var(--red)}
+.work{flex:none;width:100%}
+</style>
+<section class="band home" id="trabalhos"><div class="wrap">
+  <h2 class="dest">Trabalhos em destaque</h2>
+  <ul class="filter" role="group" aria-label="Filtrar trabalhos">
+    <li><button type="button" id="f-todos" data-f="todos" aria-pressed="true">Todos</button></li>
+    <li><button type="button" id="f-foto" data-f="foto" aria-pressed="false">Fotografia e câmera</button></li>
+    <li><button type="button" id="f-arte" data-f="arte" aria-pressed="false">Arte e figurino</button></li>
+    <li><button type="button" id="f-dir" data-f="dir" aria-pressed="false">Direção, roteiro e montagem</button></li>
+  </ul>
+  <div class="sheet" id="works"></div>
+</div></section>
+
+<style>
+#ato-sem-fim{background:#111;color:#f2f2f2}
+#ato-sem-fim .head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px 48px;align-items:end;margin-bottom:28px}
+#ato-sem-fim .head p{margin:0;color:#b5b5b5;max-width:38em}
+#ato-sem-fim .k{color:#ff4d5e;font-weight:500;margin:0 0 8px}
+.lb-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}
+.lb-bar h3{font-size:18px;letter-spacing:-.01em}
+.lb-nav{display:flex;gap:8px;align-items:center}
+.lb-nav span{color:#b5b5b5;font-size:14px;font-variant-numeric:tabular-nums;min-width:4.5em;text-align:right}
+.lb-nav button{width:44px;height:44px;border-radius:50%;border:1px solid #444;background:transparent;color:#f2f2f2;font-size:18px;cursor:pointer}
+.lb-nav button:hover{border-color:#f2f2f2}
+.lb-nav button:focus-visible{outline:2px solid #ff4d5e;outline-offset:2px}
+.lb{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;scrollbar-width:thin}
+.lb figure{flex:0 0 min(86%,880px);margin:0;scroll-snap-align:start}
+.lb img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#d9d9d9}
+.shots{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:40px}
+.shots figure{margin:0}
+.shots img{display:block;width:100%;aspect-ratio:2/3;object-fit:cover}
+.shots figure.w{grid-column:span 2}
+.shots figure.w img{aspect-ratio:4/3}
+.shots figcaption{font-size:13px;color:#b5b5b5;padding-top:6px}
+@media(max-width:900px){.shots{grid-template-columns:repeat(2,minmax(0,1fr))}.shots figure.w img{aspect-ratio:3/2}}
+@media(max-width:760px){#ato-sem-fim .head{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.shots{grid-template-columns:minmax(0,1fr)}.shots figure.w{grid-column:auto}}
+</style>
+<section class="band proj" id="ato-sem-fim"><div class="wrap">
+  <a class="back" href="#trabalhos">← Todos os trabalhos</a>
+  <div class="head">
+    <div><p class="k">Trabalho de conclusão de curso</p><h2>Ato Sem Fim</h2></div>
+    <p>Ato Sem Fim é meu TCC, dirigido por Giovanna Fangen (Senac, 2026). Assino o figurino do filme e planejei também o cabelo e a maquiagem. Pensei as roupas de Hugo, Lídia e Miranda cena a cena, a partir da personalidade e da história de cada um.</p>
+  </div>
+  <div class="lb-bar">
+    <h3>Lookbook de figurinos</h3>
+    <div class="lb-nav"><span id="lb-pos">1 / 18</span><button type="button" id="lb-prev" aria-label="Página anterior">‹</button><button type="button" id="lb-next" aria-label="Próxima página">›</button></div>
+  </div>
+  <div class="lb" id="lb" tabindex="0" aria-label="Lookbook de figurinos de Ato Sem Fim"></div>
+  <div class="shots">
+    <figure class="w"><img src="img/ato/bastidor-palco.jpg" alt="Júlia retoca a maquiagem de Nicole Cordery no palco, entre cortinas vermelhas" loading="lazy"><figcaption>Eu no retoque de maquiagem, no palco · Foto: João Caldas</figcaption></figure>
+    <figure><img src="img/ato/bastidor-maquiagem.jpg" alt="Júlia retoca a maquiagem de Nicole Cordery, de vestido branco manchado de sangue" loading="lazy"><figcaption>Eu no retoque de maquiagem da Miranda · Foto: João Caldas</figcaption></figure>
+    <figure><img src="img/ato/miranda-maos.jpg" alt="Nicole Cordery como Miranda, com as mãos estendidas" loading="lazy"><figcaption>Miranda · Foto: João Caldas</figcaption></figure>
+    <figure class="w" style="grid-column:1/-1"><img src="img/ato/bastidor-set.jpg" alt="Set do apartamento de Miranda, com luz vermelha e verde e o monitor de câmera em primeiro plano" loading="lazy" style="aspect-ratio:16/9;height:auto"><figcaption>Set do apartamento de Miranda · Foto: Matheus Gama</figcaption></figure>
+  </div>
+</div></section>
+
+<style>
+#ansiedade-e-calmaria{background:#0d110e;color:#f3ecee}
+#ansiedade-e-calmaria .head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:20px 48px;align-items:start;margin-bottom:32px}
+#ansiedade-e-calmaria .k{color:#f2a3b3;font-weight:500;margin:0 0 8px}
+#ansiedade-e-calmaria .head p{margin:0;max-width:40em;color:#e3dadd}
+#ansiedade-e-calmaria .tec{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 20px;margin:18px 0 0;font-size:15px}
+#ansiedade-e-calmaria .tec dt{color:#f2a3b3}
+#ansiedade-e-calmaria .tec dd{margin:0}
+.calm{columns:3 260px;column-gap:12px}
+.calm img{display:block;width:100%;margin:0 0 12px;break-inside:avoid}
+@media(max-width:760px){#ansiedade-e-calmaria .head{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band proj" id="ansiedade-e-calmaria"><div class="wrap">
+  <a class="back" href="#trabalhos">← Todos os trabalhos</a>
+  <div class="head">
+    <div><p class="k">Fotografia e tratamento de imagem · 2026</p><h2>Ansiedade e Calmaria</h2></div>
+    <div>
+      <p>Trabalho de concepção visual em fotografia, explorando a dualidade entre o estado de ansiedade e a busca pela calmaria. A estética do projeto parte do contraste entre o demoníaco e o angelical, traduzindo essa dicotomia por meio do diálogo entre o etéreo e o imperfeito.</p>
+      <dl class="tec">
+        <dt>Modelo</dt><dd>Sarah Lia</dd>
+        <dt>Câmera</dt><dd>Canon PowerShot SX400</dd>
+        <dt>Tratamento</dt><dd>Adobe Lightroom</dd>
+      </dl>
+    </div>
+  </div>
+  <div class="calm">
+    <img src="img/ansiedade/vermelho.jpg" alt="Retrato noturno sob luz vermelha, com touca de crochê com contas" loading="lazy">
+    <img src="img/ansiedade/folhas.jpg" alt="Modelo deitada entre folhas, com a cabeça apoiada no braço" loading="lazy">
+    <img src="img/ansiedade/deitada.jpg" alt="Modelo de roupa branca de crochê deitada sobre a grama à noite" loading="lazy">
+    <img src="img/ansiedade/maos-rosto.jpg" alt="Retrato com flash, rosto apoiado nas mãos e touca de crochê" loading="lazy">
+    <img src="img/ansiedade/verde.jpg" alt="Retrato sob luz verde, com a mão no rosto" loading="lazy">
+  </div>
+</div></section>
+
+<style>
+#bruxaria-braba{background:#1a0b1f;color:#f6eefa}
+#bruxaria-braba .grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.2fr);gap:12px;align-items:start}
+#bruxaria-braba .head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:20px 48px;margin-bottom:32px}
+#bruxaria-braba .k{color:#e39bf0;font-weight:500;margin:0 0 8px}
+#bruxaria-braba .head p{margin:0 0 12px;color:#e6d6ec;max-width:40em}
+#bruxaria-braba .head .cr{color:#c9b3d2;font-size:15px}
+.stills{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.stills img,.poster img{display:block;width:100%}
+.stills img{aspect-ratio:16/9;object-fit:cover}
+.bcap{font-size:13px;color:#c9b3d2;margin:6px 0 0}
+.stills figure,.poster{margin:0}
+@media(max-width:760px){#bruxaria-braba .head,#bruxaria-braba .grid2{grid-template-columns:minmax(0,1fr)}.poster{max-width:360px}}
+@media(max-width:480px){.stills{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band proj" id="bruxaria-braba"><div class="wrap">
+  <a class="back" href="#trabalhos">← Todos os trabalhos</a>
+  <div class="head">
+    <div><p class="k">Direção de fotografia · documentário · 2025</p><h2>Bruxaria Braba</h2></div>
+    <div>
+      <p>Bruxaria Braba acompanha a rotina de mulheres DJs, MCs e produtoras do funk paulista, mostrando de perto suas criações, performances e vivências em um cenário ainda marcado pelo machismo e preconceito.</p>
+      <p>Fui diretora de fotografia e operadora de câmera do filme.</p>
+      <p class="cr">Direção: Aline Basílio e Emy Otsuki</p>
+    </div>
+  </div>
+  <div class="grid2">
+    <figure class="poster"><img src="img/brux/brux-cartaz.jpg" alt="Cartaz do documentário Bruxaria Braba" loading="lazy"><figcaption class="bcap">Cartaz do filme</figcaption></figure>
+    <div class="stills">
+      <figure><img src="img/brux/brux-palco.jpg" alt="Trecho do documentário, com Nanda Tsunami no palco" loading="lazy"><figcaption class="bcap">Nanda Tsunami</figcaption></figure>
+      <figure><img src="img/brux/brux-lachica.jpg" alt="Trecho do documentário, com DJ Ravs" loading="lazy"><figcaption class="bcap">DJ Ravs</figcaption></figure>
+      <figure><img src="img/brux/brux-entrevista.jpg" alt="Trecho do documentário, com DJ Lorrany em entrevista" loading="lazy"><figcaption class="bcap">DJ Lorrany</figcaption></figure>
+      <figure><img src="img/brux/brux-dj.jpg" alt="Trecho do documentário, com DJ Lorrany na mesa de som" loading="lazy"><figcaption class="bcap">DJ Lorrany</figcaption></figure>
+    </div>
+  </div>
+</div></section>
+
+<style>
+#de-copas{background:#7d0a12;color:#fff}
+#de-copas .head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:20px 48px;align-items:start;margin-bottom:32px}
+#de-copas .k{color:#ffc2c7;font-weight:500;margin:0 0 8px}
+#de-copas .txt p{margin:0 0 14px;max-width:40em;color:#ffe9eb}
+#de-copas dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 20px;margin:18px 0 0;font-size:15px}
+#de-copas dt{color:#ffc2c7}
+#de-copas dd{margin:0}
+#de-copas .txt a{color:#fff;text-underline-offset:3px}
+.masonry{columns:3 260px;column-gap:12px}
+.masonry img{display:block;width:100%;margin:0 0 12px;break-inside:avoid}
+.copas-cap{font-size:13px;color:#ffc2c7;margin:4px 0 0}
+@media(max-width:760px){#de-copas .head{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band proj" id="de-copas"><div class="wrap">
+  <a class="back" href="#trabalhos">← Todos os trabalhos</a>
+  <div class="head">
+    <div><p class="k">Concepção visual em direção de fotografia · 2025</p><h2>De Copas</h2></div>
+    <div class="txt">
+      <p>Neste ensaio, explorei a simbologia das cartas de baralho, principalmente a figura do coringa, ligada à imprevisibilidade e à oscilação de sentimentos, para expressar uma tristeza profunda.</p>
+      <p>Fotografei com ISO alto, usei closes para reforçar a expressão melancólica da personagem e trabalhei o branco e o vermelho, as cores de uma carta de baralho. Uma das referências foi o videoclipe de <a href="https://youtu.be/ePsqyPMIg6I" target="_blank" rel="noopener">“My Kink Is Karma”, de Chappell Roan</a>.</p>
+      <dl>
+        <dt>Modelo</dt><dd>Luana Christianini</dd>
+        <dt>Assistente</dt><dd>Mariana Gerloff</dd>
+        <dt>Câmera</dt><dd>Canon EOS 1300D, lente EF-S 18–55 mm</dd>
+      </dl>
+    </div>
+  </div>
+  <div class="masonry">
+    <img src="img/copas/capa.jpg" alt="Coringa triste com as mãos nos ouvidos, fundo vermelho" loading="lazy">
+    <img src="img/copas/maos-rosto.jpg" alt="Coringa com o rosto apoiado nas mãos de luvas de renda" loading="lazy">
+    <img src="img/copas/pb-coroa.jpg" alt="Retrato em preto e branco com coroa de papel e sombra em forma de coração" loading="lazy">
+    <img src="img/copas/silencio-1.jpg" alt="Coringa com o dedo sobre os lábios, fundo vermelho" loading="lazy">
+    <img src="img/copas/coroa-lagrima.jpg" alt="Coringa de coroa olhando para cima, fundo vermelho" loading="lazy">
+    <img src="img/copas/olhar-cima.jpg" alt="Coringa com colar de pérolas olhando para cima" loading="lazy">
+    <img src="img/copas/maos-luvas.jpg" alt="Coringa com as mãos no rosto, de luvas de renda" loading="lazy">
+    <img src="img/copas/cachorro.jpg" alt="Coringa abraçada a um cachorro, fundo vermelho" loading="lazy">
+    <img src="img/copas/silencio-2.jpg" alt="Coringa com o dedo sobre os lábios, variação" loading="lazy">
+    <img src="img/copas/azul.jpg" alt="Coringa sob luz azul, com coroa" loading="lazy">
+  </div>
+</div></section>
+
+<style>
+#o-que-aconteceu-ontem{background:#2b0a33;color:#fbeefe}
+#o-que-aconteceu-ontem .head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:20px 48px;margin-bottom:32px}
+#o-que-aconteceu-ontem .k{color:#f59ae6;font-weight:500;margin:0 0 8px}
+#o-que-aconteceu-ontem .head p{margin:0 0 12px;color:#ecd8ef;max-width:40em}
+.ficha{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 20px;margin:16px 0 0;font-size:15px}
+.ficha dt{color:#f59ae6}
+.ficha dd{margin:0}
+.ontem{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;align-items:start}
+.ontem figure{margin:0}
+.ontem img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover;object-position:50% 40%}
+.ontem .tall{grid-row:span 2}
+.ontem .tall img{aspect-ratio:9/16}
+.ocap{font-size:13px;color:#d9bfdd;margin:6px 0 0}
+@media(max-width:760px){#o-que-aconteceu-ontem .head{grid-template-columns:minmax(0,1fr)}.ontem{grid-template-columns:repeat(2,minmax(0,1fr))}.ontem .tall{grid-row:auto}}
+@media(max-width:480px){.ontem{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band proj" id="o-que-aconteceu-ontem"><div class="wrap">
+  <a class="back" href="#trabalhos">← Todos os trabalhos</a>
+  <div class="head">
+    <div><p class="k">Direção · curta-metragem de thriller · 2024</p><h2>O que Aconteceu Ontem?</h2></div>
+    <div>
+      <p>Durante uma festa em um escritório de advocacia, um homem negro e uma mulher branca são presos acusados de cometerem um assassinato. Ao serem questionados, acusam-se ao narrar como chegaram à cena do crime, confundindo os investigadores que devem deliberar sobre quem é o culpado.</p>
+      <p>Dirigi o curta.</p>
+      <dl class="ficha">
+        <dt>Elenco</dt><dd>Clara Raddatz, João Victor Alves, Lisandro Di Prospero, Harryson Oliveira e Wagner Jovanaci</dd>
+        <dt>Roteiro</dt><dd>Letícia Fernandes</dd>
+        <dt>Direção</dt><dd>Júlia Parra Colonato</dd>
+      </dl>
+    </div>
+  </div>
+  <div class="ontem">
+    <figure class="tall"><img src="img/ontem/cartaz.jpg" alt="Cartaz de O que Aconteceu Ontem?" loading="lazy"><figcaption class="ocap">Cartaz do filme</figcaption></figure>
+    <figure class="tall"><img src="img/ontem/clara-joao.jpg" alt="Clara Raddatz e João Victor Alves lado a lado sob luz laranja, com as mãos sujas de sangue" loading="lazy"><figcaption class="ocap">Clara Raddatz e João Victor Alves</figcaption></figure>
+    <figure><img src="img/ontem/festa-trio.jpg" alt="Três personagens posam diante de cortina prateada e faixa de 1979, sob globo espelhado" loading="lazy"><figcaption class="ocap" id="cap-festa">João Victor Alves, Wagner Jovanaci e Clara Raddatz</figcaption></figure>
+    <figure><img src="img/ontem/bar.jpg" alt="Dois personagens no balcão do bar, sob luz magenta" loading="lazy"><figcaption class="ocap" id="cap-bar">João Victor Alves e Clara Raddatz, com Wagner Jovanaci ao fundo</figcaption></figure>
+    <figure><img src="img/ontem/interrogatorio.jpg" alt="Personagem interrogada sob luz verde, de frente para dois investigadores de costas" loading="lazy"><figcaption class="ocap" id="cap-inter">Clara Raddatz, com Lisandro Di Prospero e Harryson Oliveira de costas</figcaption></figure>
+    <figure><img src="img/ontem/polaroid.jpg" alt="Polaroid de Júlia no set, segurando a claquete do filme" loading="lazy"><figcaption class="ocap" id="cap-pola">Eu no set, com a claquete</figcaption></figure>
+  </div>
+</div></section>
+
+<style>
+#ruas-manchadas-de-sangue{background:#f3f1ee;color:#1a1a1a}
+#ruas-manchadas-de-sangue .k{color:#a1121b}
+#attina{background:#160c0e;color:#f6eef0}
+#attina .k{color:#ff8a8a}
+.pg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:24px clamp(28px,5vw,72px);align-items:start}
+.pg figure{margin:0}
+.pg img{display:block;width:100%}
+.pg .k{font-weight:500;margin:0 0 8px}
+.pg h2{margin-bottom:20px}
+.pg p{margin:0 0 14px;max-width:40em}
+.pg dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 20px;margin:18px 0 0;font-size:15px}
+.pg dt{opacity:.7}
+.pg dd{margin:0}
+.pg .vids a{color:inherit}
+.pcap{font-size:13px;opacity:.7;margin:6px 0 0}
+@media(max-width:760px){.pg{grid-template-columns:minmax(0,1fr)}.pg figure{max-width:460px}}
+</style>
+<section class="band proj" id="ruas-manchadas-de-sangue"><div class="wrap">
+  <a class="back" href="#trabalhos">← Todos os trabalhos</a>
+  <div class="pg">
+    <figure><img src="img/ruas/cartaz.jpg" alt="Cartaz do documentário Ruas Manchadas de Sangue: uma mulher atravessa uma faixa de pedestres em foto preto e branco" loading="lazy"><figcaption class="pcap">Cartaz do filme</figcaption></figure>
+    <div>
+      <p class="k">Assistência de fotografia e operação de câmera · documentário · 2025</p>
+      <h2>Ruas Manchadas de Sangue</h2>
+      <p>Em São Paulo, as ruas Moacir Piza e Peixoto Gomide levam o nome de homens que cometeram feminicídios, lembrados como figuras de prestígio enquanto suas vítimas foram apagadas. A partir de arquivos, registros da cidade e vozes de pesquisadoras, o documentário pergunta quem a cidade escolhe lembrar e quem ela silencia.</p>
+      <p>Fui assistente de fotografia e operadora de câmera do documentário.</p>
+      <dl><dt>Direção</dt><dd>Giovanna Fangen</dd></dl>
+    </div>
+  </div>
+</div></section>
+
+<section class="band proj" id="attina"><div class="wrap">
+  <a class="back" href="#trabalhos">← Todos os trabalhos</a>
+  <div class="pg">
+    <figure><img src="img/attina-vermelho-p.jpg" alt="Ensaio fotográfico de Attina, com Stella Kochen" loading="lazy"><figcaption class="pcap">Foto: Allan Vorthez</figcaption></figure>
+    <div>
+      <p class="k">Roteiro, direção e direção de arte · projeto de hipermídia · 2023</p>
+      <h2>Attina, a Rainha da América Latina</h2>
+      <p>Falso documentário que acompanha Attina (Stella Kochen), jovem cantora pop. Impulsionada pelo hit “Ascendente”, ela é lançada ao firmamento das grandes estrelas. No entanto, desentendimentos com sua equipe surgem como um eclipse em sua carreira meteórica. Em “A vida pós o hit do verão”, os bastidores revelam versões conflitantes. Afinal, qual é a história oficial?</p>
+      <p>O projeto reuniu música satírica, videoclipe, sessão de fotos, documentário e website.</p>
+      <dl><dt>Direção e roteiro</dt><dd>Rafael Vieira e Júlia Colonato</dd></dl>
+      <p class="vids"><a href="https://www.youtube.com/watch?v=TJIXpTORmVY" target="_blank" rel="noopener">Clipe “Ascendente”</a><a href="https://www.youtube.com/watch?v=jQVyrPDitVg" target="_blank" rel="noopener">Documentário</a></p>
+    </div>
+  </div>
+</div></section>
+
+<style>
+#experiencia{border-top:1px solid var(--line)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:24px clamp(24px,5vw,72px)}
+.free{margin:10px 0 0;color:var(--soft)}
+.jobs{list-style:none;margin:0;padding:0}
+.jobs li{display:grid;grid-template-columns:7em minmax(0,1fr);gap:4px 24px;padding:20px 0;border-top:1px solid var(--line)}
+.jobs li:first-child{border-top:0;padding-top:0}
+.jobs .when{color:var(--soft);white-space:nowrap;font-variant-numeric:tabular-nums}
+.jobs h3{font-size:20px;letter-spacing:-.01em}
+.jobs .where{margin:2px 0 6px;color:var(--soft)}
+.jobs p{margin:0;max-width:60ch}
+.jobs p.vids{margin-top:6px}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.jobs li{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band home" id="experiencia"><div class="wrap two">
+  <div><h2>Experiência profissional</h2><p class="free">Trabalhos como freelancer</p></div>
+  <ol class="jobs">
+    <li>
+      <span class="when">2026</span>
+      <div><h3>Assistente de Produção de Casting</h3><p class="where">Elipse Films</p><p>Organizo os testes de elenco, cuido da agenda e faço a comunicação com os atores.</p></div>
+    </li>
+    <li>
+      <span class="when">Jan 2026</span>
+      <div><h3>Assistente de Pós-Produção</h3><p class="where">Produtora Hiperativa Mídia</p><p>Fiz a ponte entre o cliente e a equipe de pós, acompanhando o cronograma de entregas e o andamento das etapas finais do projeto.</p></div>
+    </li>
+    <li>
+      <span class="when">Dez 2025</span>
+      <div><h3>Segunda Assistente de Direção</h3><p class="where">Produtora Hiperativa Mídia · filme publicitário para a EDP Brasil</p><p>Dei apoio à direção, organizei o set e o cronograma de gravações e fiz a comunicação entre as equipes.</p><p class="vids"><a href="https://www.youtube.com/watch?v=_-LWv3e6TH8" target="_blank" rel="noopener">Assistir ao comercial</a></p></div>
+    </li>
+  </ol>
+</div></section>
+
+<style>
+#sobre{background:var(--tint)}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px clamp(24px,4vw,56px);margin-top:36px}
+.cols h3{font-size:17px;letter-spacing:-.01em;margin-bottom:12px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+.rows{list-style:none;margin:0 0 32px;padding:0}
+.rows li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 16px;padding:7px 0}
+.rows li>span:last-child{color:var(--soft);white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums}
+.rows small{display:block;color:var(--soft);font-size:14px}
+.rows:last-child{margin-bottom:0}
+.perfil{margin:0;padding:7px 0}
+@media(max-width:900px){.cols{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.cols{grid-template-columns:minmax(0,1fr)}}
+.about{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px clamp(28px,5vw,72px);align-items:center;padding-bottom:clamp(32px,4vw,56px);border-bottom:1px solid var(--line)}
+.about figure{margin:0}
+.about img{display:block;width:100%;aspect-ratio:2/3;object-fit:cover;max-height:640px}
+.about h2{margin-bottom:20px}
+.about p{margin:0 0 16px;font-size:17px;max-width:38em}
+.about p:last-child{margin-bottom:0}
+@media(max-width:760px){.about{grid-template-columns:minmax(0,1fr)}.about figure{max-width:420px}}
+</style>
+<section class="band home" id="sobre"><div class="wrap">
+  <div class="about">
+    <figure><img src="img/julia.jpg" alt="Retrato de Júlia Parra Colonato, de blusa vermelha, sobre fundo escuro" loading="lazy"></figure>
+    <div>
+      <h2>Sobre</h2>
+      <p>A paixão pela arte nasceu quando eu ainda era pequena e comecei minha formação em ballet clássico. Cresci e me interessei por outras linguagens como forma de me expressar e contar boas histórias. Então, iniciei o curso de Audiovisual no Centro Universitário Senac, em São Paulo.</p>
+      <p>Durante a graduação, o processo de composição da imagem me cativou, e me especializei em direção de fotografia, operação de câmera, direção de arte e figurino.</p>
+      <p>Atualmente, trabalho como assistente de direção em sets publicitários e como assistente de pós-produção, auxiliando no atendimento ao cliente e na organização de demandas e contribuindo para o fluxo dos projetos.</p>
+    </div>
+  </div>
+  <div class="cols">
+    <div>
+      <h3>Formação</h3>
+      <ul class="rows">
+        <li><span>Audiovisual<small>Centro Universitário Senac</small></span><span>2026</span></li>
+        <li><span>Fábrica de Figurinos<small>Extensão acadêmica Senac SP</small></span><span>cursando</span></li>
+        <li><span>Edição de vídeo Adobe Premiere<small>Senac</small></span><span>2025</span></li>
+      </ul>
+      <h3>Idiomas</h3>
+      <ul class="rows">
+        <li><span>Inglês fluente<small>Proficiency, Cultura Inglesa</small></span><span>2022</span></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Ferramentas</h3>
+      <ul class="rows">
+        <li><span>Adobe Lightroom e Photoshop</span><span>intermediário</span></li>
+        <li><span>Adobe Premiere e CapCut</span><span>intermediário</span></li>
+        <li><span>Canva e Trello</span><span>avançado</span></li>
+        <li><span>Pacote Office e Google Workspace</span><span>avançado</span></li>
+      </ul>
+      <h3>Perfil</h3>
+      <p class="perfil">Sou comunicativa, criativa, organizada e proativa. Gosto de trabalhar em equipe, resolvo problemas com facilidade e tenho afinidade com mídias sociais.</p>
+    </div>
+    <div>
+      <h3>Outras formações</h3>
+      <ul class="rows">
+        <li><span>Street dance<small>Studio Corpore Sano</small></span><span>desde 2024</span></li>
+        <li><span>Guitarra<small>Riff Musical</small></span><span>2023</span></li>
+        <li><span>Ballet clássico, bailarina formada<small>Studio de Dança Hilda Maria</small></span><span>2019</span></li>
+        <li><span>Professora de ballet, baby class<small>Estágio, crianças de 4 a 6 anos</small></span><span>2019</span></li>
+        <li><span>Teatro<small>Colégio Educandário</small></span><span>2018</span></li>
+        <li><span>Teclado</span><span>2016</span></li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<style>
+#contato .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 48px;align-items:start}
+.contact{list-style:none;margin:0;padding:0}
+.contact li{padding:14px 0;border-bottom:1px solid var(--line)}
+.contact li:first-child{padding-top:0}
+.contact span{display:block;font-size:14px;color:var(--soft)}
+.contact a{font-size:18px;font-weight:500;text-decoration:none;overflow-wrap:anywhere}
+.contact a:hover,.contact a:focus-visible{color:var(--red)}
+.fine{grid-column:1/-1;font-size:14px;color:var(--soft);margin:24px 0 0}
+@media(max-width:760px){#contato .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<footer class="band" id="contato"><div class="wrap">
+  <h2>Contato</h2>
+  <ul class="contact">
+    <li><span>E-mail</span><a href="mailto:jpcolonato@gmail.com">jpcolonato@gmail.com</a></li>
+    <li><span>Telefone e WhatsApp</span><a href="tel:+5511989042458">(11) 98904-2458</a></li>
+    <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/j%C3%BAlia-parra-colonato" target="_blank" rel="noopener">linkedin.com/in/júlia-parra-colonato</a></li>
+  </ul>
+  <p class="fine">© 2026 Júlia Parra Colonato</p>
+</div></footer>
+
+<script>
+{
+// Para pôr uma foto num trabalho, preencha img com o caminho do arquivo, ex.: img:"fotos/bruxaria-braba.jpg"
+const works=[
+  {t:"Ato Sem Fim",s:"ato-sem-fim",k:"Curta-metragem de ficção, TCC",y:"2026",r:["Figurinista","Cabelo e maquiagem","Assistência de arte","Montagem"],c:["arte","dir"],cr:[["Direção","Giovanna Fangen"],["Roteiro","Giovanna Fangen e Vitória Stefanini"]],
+   img:"img/ato/capa.jpg",ar:1.5,alt:"Nicole Cordery como Miranda, em meio à fumaça sob luz azul e âmbar",ph:"Foto: João Caldas",
+   v:[["Lookbook de figurino e bastidores","#ato-sem-fim"]],
+   d:"Miranda (Nicole Cordery) é uma atriz de teatro reconhecida no circuito artístico paulistano que, ao ser convidada para interpretar Sônia em uma adaptação da Valsa nº 6, de Nelson Rodrigues, mergulha intensamente no processo de criação da personagem, ultrapassando os limites entre a atuação e sua vida pessoal, até ser levada a um estado de confusão em que já não consegue distinguir quem é fora do palco."},
+  {t:"Ansiedade e Calmaria",s:"ansiedade-e-calmaria",k:"Ensaio fotográfico",y:"2026",r:["Fotografia","Tratamento de imagem"],c:["foto"],cr:[["Modelo","Sarah Lia"]],
+   img:"img/ansiedade/maos-rosto.jpg",ar:.5625,alt:"Retrato com flash, rosto apoiado nas mãos e touca de crochê com contas",
+   d:"Ensaio sobre a dualidade entre a ansiedade e a busca pela calmaria, no contraste entre o demoníaco e o angelical.",
+   v:[["Ver o ensaio","#ansiedade-e-calmaria"]]},
+  {t:"Bruxaria Braba",s:"bruxaria-braba",k:"Documentário",y:"2025",r:["Direção de fotografia","Operação de câmera"],c:["foto"],cr:[["Direção","Aline Basílio e Emy Otsuki"]],
+   img:"img/brux/brux-cartaz.jpg",ar:.5625,alt:"Cartaz do documentário Bruxaria Braba",
+   d:"Bruxaria Braba acompanha a rotina de mulheres DJs, MCs e produtoras do funk paulista, mostrando de perto suas criações, performances e vivências em um cenário ainda marcado pelo machismo e preconceito.",
+   v:[["Ver imagens do filme","#bruxaria-braba"]]},
+  {t:"De Copas",s:"de-copas",k:"Ensaio fotográfico",y:"2025",r:["Fotografia","Caracterização","Cenário","Iluminação","Tratamento"],c:["foto","arte"],cr:[["Modelo","Luana Christianini"],["Assistente","Mariana Gerloff"]],
+   img:"img/copas/capa.jpg",ar:1.5,alt:"Luana Christianini maquiada como coringa triste, com as mãos nos ouvidos, diante de fundo vermelho",
+   d:"Ensaio sobre a figura do coringa das cartas de baralho, com caracterização, cenário, luz e tratamento feitos por mim.",
+   v:[["Ver o ensaio","#de-copas"]]},
+  {t:"Ruas Manchadas de Sangue",s:"ruas-manchadas-de-sangue",k:"Documentário",y:"2025",r:["Assistência de fotografia","Operação de câmera"],c:["foto"],cr:[["Direção","Giovanna Fangen"]],
+   img:"img/ruas/cartaz.jpg",ar:.676,alt:"Cartaz do documentário Ruas Manchadas de Sangue",
+   d:"Em São Paulo, as ruas Moacir Piza e Peixoto Gomide levam o nome de homens que cometeram feminicídios, lembrados como figuras de prestígio enquanto suas vítimas foram apagadas. A partir de arquivos, registros da cidade e vozes de pesquisadoras, o documentário pergunta quem a cidade escolhe lembrar e quem ela silencia."},
+  {t:"O que Aconteceu Ontem?",s:"o-que-aconteceu-ontem",k:"Curta-metragem, thriller",y:"2024",r:["Direção"],c:["dir"],cr:[["Roteiro","Letícia Fernandes"]],
+   img:"img/ontem/clara-joao.jpg",ar:.566,alt:"Clara Raddatz e João Victor Alves lado a lado sob luz laranja",
+   d:"Durante uma festa em um escritório de advocacia, um homem negro e uma mulher branca são presos acusados de cometerem um assassinato.",
+   v:[["Ver cartaz e bastidores","#o-que-aconteceu-ontem"]]},
+  {t:"Attina, a Rainha da América Latina",s:"attina",k:"Projeto de hipermídia: falso documentário e videoclipe",y:"2023",r:["Roteiro","Direção","Direção de arte"],c:["dir","arte"],cr:[["Direção e roteiro","Rafael Vieira e Júlia Colonato"]],
+   img:"img/attina-vermelho-p.jpg",ar:1.103,alt:"Ensaio fotográfico de Attina, com Stella Kochen",ph:"Foto: Allan Vorthez",
+   d:"Falso documentário que acompanha Attina (Stella Kochen), jovem cantora pop. Impulsionada pelo hit “Ascendente”, ela é lançada ao firmamento das grandes estrelas. No entanto, desentendimentos com sua equipe surgem como um eclipse em sua carreira meteórica. Em “A vida pós o hit do verão”, os bastidores revelam versões conflitantes. Afinal, qual é a história oficial?",
+   v:[["Clipe “Ascendente”","https://www.youtube.com/watch?v=TJIXpTORmVY"],["Documentário","https://www.youtube.com/watch?v=jQVyrPDitVg"]]},
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const box=document.getElementById("works");
+box.innerHTML=works.map(w=>`<figure class="work" data-c="${esc(w.c.join(" "))}" data-ar="${w.ar}"><a href="#${esc(w.s)}">
+  <div class="frame" style="aspect-ratio:${w.ar}"><img src="${esc(w.img)}" alt="${esc(w.alt||w.t)}" loading="lazy"></div>
+  <figcaption>
+    <h3>${esc(w.t)}</h3>
+    <p class="meta">${esc(w.k)}${w.y?` · ${esc(w.y)}`:""}</p>
+    <p class="roles">${w.r.map(esc).join(", ")}</p>
+    <span class="more">Ver projeto</span>
+  </figcaption>
+</a></figure>`).join("");
+const GAP=20;
+const justify=()=>{
+  const W=box.clientWidth;const items=[...box.querySelectorAll(".work")].filter(x=>!x.hidden);
+  if(W<560){items.forEach(x=>x.style.width="100%");return;}
+  const T=W<900?300:380,n=items.length,ars=items.map(x=>+x.dataset.ar);
+  const hOf=(i,j)=>{let sm=0;for(let k=i;k<j;k++)sm+=ars[k];return (W-GAP*(j-i-1)-1)/sm;};
+  let best=null;
+  for(let mask=0;mask<(1<<Math.max(0,n-1));mask++){
+    const cuts=[0];for(let k=1;k<n;k++)if(mask>>(k-1)&1)cuts.push(k);cuts.push(n);
+    let cost=0,ok=true,hs=[];
+    for(let r=0;r<cuts.length-1;r++){const h=hOf(cuts[r],cuts[r+1]);if(h>T*1.6||h<T*.55){ok=false;break;}hs.push(h);cost+=(h-T)**2;}
+    if(ok&&(!best||cost<best.cost))best={cost,cuts,hs};
+  }
+  if(!best){items.forEach(x=>x.style.width="100%");return;}
+  for(let r=0;r<best.hs.length;r++)for(let k=best.cuts[r];k<best.cuts[r+1];k++)items[k].style.width=Math.floor(ars[k]*best.hs[r])+"px";
+};
+const jro=new ResizeObserver(justify);jro.observe(box);
+const projs=works.map(w=>document.getElementById(w.s)).filter(Boolean);
+works.forEach((w,i)=>{
+  const sec=document.getElementById(w.s); if(!sec) return;
+  const pv=works[i-1],nx=works[i+1];
+  const nav=document.createElement("div");nav.className="pnav";nav.setAttribute("role","navigation");nav.setAttribute("aria-label","Outros projetos");
+  nav.innerHTML=(pv?`<a class="pv" href="#${esc(pv.s)}"><span>← Anterior</span><b>${esc(pv.t)}</b></a>`:"")+(nx?`<a class="nx" href="#${esc(nx.s)}"><span>Próximo →</span><b>${esc(nx.t)}</b></a>`:`<a class="nx" href="#trabalhos"><span>Voltar</span><b>Todos os trabalhos</b></a>`);
+  sec.querySelector(".wrap").appendChild(nav);
+});
+const route=()=>{
+  const h=decodeURIComponent(location.hash.slice(1));
+  const target=projs.find(x=>x.id===h);
+  projs.forEach(x=>x.classList.toggle("on",x===target));
+  document.body.classList.toggle("inproj",!!target);
+  if(target){window.scrollTo(0,0);const t=target.querySelector("h2");document.title=(t?t.textContent+" · ":"")+"Júlia Colonato Portfólio";}
+  else{document.title="Júlia Colonato Portfólio";const el=h&&document.getElementById(h);if(el)requestAnimationFrame(()=>el.scrollIntoView());}
+};
+window.addEventListener("hashchange",route);
+route();
+const btns=[...document.querySelectorAll(".filter button")];
+btns.forEach(b=>b.addEventListener("click",()=>{
+  const f=b.dataset.f;
+  btns.forEach(x=>x.setAttribute("aria-pressed",String(x===b)));
+  box.querySelectorAll(".work").forEach(el=>{el.hidden=f!=="todos"&&!el.dataset.c.split(" ").includes(f);});
+  justify();
+}));
+const lb=document.getElementById("lb");
+lb.innerHTML=Array.from({length:18},(_,i)=>`<figure><img src="img/ato/lookbook-${String(i).padStart(2,"0")}.jpg" alt="${i?"Lookbook, cena "+i:"Capa do lookbook de figurinos"}" loading="${i<2?"eager":"lazy"}"></figure>`).join("");
+const items=[...lb.children],pos=document.getElementById("lb-pos");
+let cur=0;
+const go=n=>{cur=Math.max(0,Math.min(items.length-1,n));items[cur].scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth",block:"nearest",inline:"start"});};
+document.getElementById("lb-prev").addEventListener("click",()=>go(cur-1));
+document.getElementById("lb-next").addEventListener("click",()=>go(cur+1));
+lb.addEventListener("keydown",e=>{if(e.key==="ArrowRight"){e.preventDefault();go(cur+1);}if(e.key==="ArrowLeft"){e.preventDefault();go(cur-1);}});
+const lbo=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting&&e.intersectionRatio>.6){cur=items.indexOf(e.target);pos.textContent=`${cur+1} / ${items.length}`;}});},{root:lb,threshold:[.6]});
+items.forEach(it=>lbo.observe(it));
+}
+</script>
+</body>
+</html>
