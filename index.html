@@ -137,13 +137,13 @@ nav ul a:hover,nav ul a:focus-visible{color:var(--ink)}
 .lb{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;scrollbar-width:thin}
 .lb figure{flex:0 0 min(86%,880px);margin:0;scroll-snap-align:start}
 .lb img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#d9d9d9}
-.shots{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:40px}
+.shots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:40px}
 .shots figure{margin:0}
 .shots img{display:block;width:100%;aspect-ratio:2/3;object-fit:cover}
 .shots figure.w{grid-column:span 2}
 .shots figure.w img{aspect-ratio:4/3}
 .shots figcaption{font-size:13px;color:#b5b5b5;padding-top:6px}
-@media(max-width:900px){.shots{grid-template-columns:repeat(2,minmax(0,1fr))}.shots figure.w img{aspect-ratio:3/2}}
+@media(max-width:900px){.shots{grid-template-columns:minmax(0,1fr)}.shots figure,.shots figure.w{grid-column:auto!important}.shots figure.w img{aspect-ratio:3/2}.shots img{max-height:80vh}}
 @media(max-width:760px){#ato-sem-fim .head{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:480px){.shots{grid-template-columns:minmax(0,1fr)}.shots figure.w{grid-column:auto}}
 </style>
@@ -164,7 +164,6 @@ nav ul a:hover,nav ul a:focus-visible{color:var(--ink)}
   <div class="lb" id="lb" tabindex="0" aria-label="Lookbook de figurinos de Ato Sem Fim"></div>
   <div class="shots">
     <figure class="w"><img src="img/ato/bastidor-palco.jpg" alt="Júlia retoca a maquiagem de Nicole Cordery no palco, entre cortinas vermelhas" loading="lazy"><figcaption>Eu no retoque de maquiagem, no palco · Foto: João Caldas</figcaption></figure>
-    <figure><img src="img/ato/bastidor-maquiagem.jpg" alt="Júlia retoca a maquiagem de Nicole Cordery, de vestido branco manchado de sangue" loading="lazy"><figcaption>Eu no retoque de maquiagem da Miranda · Foto: João Caldas</figcaption></figure>
     <figure><img src="img/ato/miranda-maos.jpg" alt="Nicole Cordery como Miranda, com as mãos estendidas" loading="lazy"><figcaption>Miranda · Foto: João Caldas</figcaption></figure>
     <figure class="w" style="grid-column:1/-1"><img src="img/ato/bastidor-set.jpg" alt="Set do apartamento de Miranda, com luz vermelha e verde e o monitor de câmera em primeiro plano" loading="lazy" style="aspect-ratio:16/9;height:auto"><figcaption>Set do apartamento de Miranda · Foto: Matheus Gama</figcaption></figure>
   </div>
