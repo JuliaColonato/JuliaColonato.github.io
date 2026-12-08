@@ -131,8 +131,12 @@ nav ul a:hover,nav ul a:focus-visible{color:var(--ink)}
 
 <style>
 #ato-sem-fim{background:#111;color:#f2f2f2}
-#ato-sem-fim .head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px 48px;align-items:end;margin-bottom:28px}
-#ato-sem-fim .head p{margin:0;color:#b5b5b5;max-width:38em}
+#ato-sem-fim .head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:16px 48px;align-items:start;margin-bottom:28px}
+#ato-sem-fim .head .txt p{margin:0 0 12px;color:#c9c9c9;max-width:40em}
+#ato-sem-fim .head .k{margin:0 0 8px}
+.ficha2{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 20px;margin:6px 0 0;font-size:15px}
+.ficha2 dt{color:#ff4d5e}
+.ficha2 dd{margin:0}
 #ato-sem-fim .k{color:#ff4d5e;font-weight:500;margin:0 0 8px}
 .lb-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}
 .lb-bar h3{font-size:18px;letter-spacing:-.01em}
@@ -158,7 +162,11 @@ nav ul a:hover,nav ul a:focus-visible{color:var(--ink)}
   <a class="back" href="#trabalhos">← Todos os trabalhos</a>
   <div class="head">
     <div><p class="k">Trabalho de conclusão de curso</p><h2>Ato Sem Fim</h2></div>
-    <p>Ato Sem Fim é meu TCC, dirigido por Giovanna Fangen (Senac, 2026). Assino o figurino do filme e planejei também o cabelo e a maquiagem. Pensei as roupas de Hugo, Lídia e Miranda cena a cena, a partir da personalidade e da história de cada um.</p>
+    <div class="txt">
+      <p>Miranda (Nicole Cordery) é uma atriz de teatro reconhecida no circuito artístico paulistano que, ao ser convidada para interpretar Sônia em uma adaptação da Valsa nº 6, de Nelson Rodrigues, mergulha intensamente no processo de criação da personagem, ultrapassando os limites entre a atuação e sua vida pessoal, até ser levada a um estado de confusão em que já não consegue distinguir quem é fora do palco.</p>
+      <p>Ato Sem Fim é meu TCC (Senac, 2026). Fui a montadora do filme e assino o figurino, além do cabelo e da maquiagem. Pensei as roupas de Hugo, Lídia e Miranda cena a cena, a partir da personalidade e da história de cada um.</p>
+      <dl class="ficha2"><dt>Direção</dt><dd>Giovanna Fangen</dd><dt>Roteiro</dt><dd>Giovanna Fangen e Vitória Stefanini</dd><dt>Montagem e figurino</dt><dd>Júlia Parra Colonato</dd></dl>
+    </div>
   </div>
   <div class="lb-bar">
     <h3>Lookbook de figurinos</h3>
@@ -499,7 +507,7 @@ nav ul a:hover,nav ul a:focus-visible{color:var(--ink)}
 {
 // Para pôr uma foto num trabalho, preencha img com o caminho do arquivo, ex.: img:"fotos/bruxaria-braba.jpg"
 const works=[
-  {t:"Ato Sem Fim",s:"ato-sem-fim",k:"Curta-metragem de ficção, TCC",y:"2026",r:["Figurinista","Cabelo e maquiagem","Assistência de arte","Montagem"],c:["arte","dir"],cr:[["Direção","Giovanna Fangen"],["Roteiro","Giovanna Fangen e Vitória Stefanini"]],
+  {t:"Ato Sem Fim",s:"ato-sem-fim",k:"Curta-metragem de ficção, TCC",y:"2026",r:["Montagem","Figurino","Cabelo e maquiagem","Assistência de arte"],c:["arte","dir"],cr:[["Direção","Giovanna Fangen"],["Roteiro","Giovanna Fangen e Vitória Stefanini"]],
    img:"img/ato/capa.jpg",ar:1.5,alt:"Nicole Cordery como Miranda, em meio à fumaça sob luz azul e âmbar",ph:"Foto: João Caldas",
    v:[["Lookbook de figurino e bastidores","#ato-sem-fim"]],
    d:"Miranda (Nicole Cordery) é uma atriz de teatro reconhecida no circuito artístico paulistano que, ao ser convidada para interpretar Sônia em uma adaptação da Valsa nº 6, de Nelson Rodrigues, mergulha intensamente no processo de criação da personagem, ultrapassando os limites entre a atuação e sua vida pessoal, até ser levada a um estado de confusão em que já não consegue distinguir quem é fora do palco."},
