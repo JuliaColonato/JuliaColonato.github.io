@@ -129,6 +129,16 @@ nav ul a:hover,nav ul a:focus-visible{color:var(--ink)}
 #ato-sem-fim .head .txt p.vids{margin:14px 0 0}
 #ato-sem-fim .vids a{color:#f2f2f2}
 #ato-sem-fim .k{color:#ff4d5e;font-weight:500;margin:0 0 8px}
+.trailer{position:relative;aspect-ratio:16/9;margin:0 0 40px;background:#000;overflow:hidden}
+.trailer iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.tr-face{position:absolute;inset:0;display:block}
+.tr-face img{width:100%;height:100%;object-fit:cover;opacity:.8;transition:opacity .3s}
+.tr-face:hover img,.tr-face:focus-visible img{opacity:1}
+.tr-face:focus-visible{outline:2px solid #ff4d5e;outline-offset:3px}
+.tr-play{position:absolute;left:50%;top:50%;width:84px;height:84px;margin:-42px 0 0 -42px;border-radius:50%;background:#ff4d5e;box-shadow:0 8px 30px rgba(0,0,0,.35)}
+.tr-play::after{content:"";position:absolute;left:34px;top:26px;border-left:24px solid #fff;border-top:16px solid transparent;border-bottom:16px solid transparent}
+.tr-lab{position:absolute;left:20px;bottom:16px;font-family:"Inter Tight",sans-serif;font-weight:600;font-size:20px;color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.6)}
+@media(max-width:600px){.tr-play{width:64px;height:64px;margin:-32px 0 0 -32px}.tr-play::after{left:26px;top:20px;border-left-width:18px;border-top-width:12px;border-bottom-width:12px}}
 .lb-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}
 .lb-bar h3{font-size:18px;letter-spacing:-.01em}
 .lb-nav{display:flex;gap:8px;align-items:center}
@@ -157,8 +167,14 @@ nav ul a:hover,nav ul a:focus-visible{color:var(--ink)}
       <p>Miranda (Nicole Cordery) é uma atriz de teatro reconhecida no circuito artístico paulistano que, ao ser convidada para interpretar Sônia em uma adaptação da Valsa nº 6, de Nelson Rodrigues, mergulha intensamente no processo de criação da personagem, ultrapassando os limites entre a atuação e sua vida pessoal, até ser levada a um estado de confusão em que já não consegue distinguir quem é fora do palco.</p>
       <p>Ato Sem Fim é meu TCC (Senac, 2026). Fui a montadora do filme e assino o figurino, além do cabelo e da maquiagem. Pensei as roupas de Hugo, Lídia e Miranda cena a cena, a partir da personalidade e da história de cada um.</p>
       <dl class="ficha2"><dt>Direção</dt><dd>Giovanna Fangen</dd><dt>Roteiro</dt><dd>Giovanna Fangen e Vitória Stefanini</dd><dt>Montagem e figurino</dt><dd>Júlia Parra Colonato</dd></dl>
-      <p class="vids"><a href="https://www.youtube.com/watch?v=tCEGy8Ji3RE" target="_blank" rel="noopener">Assistir ao trailer</a></p>
     </div>
+  </div>
+  <div class="trailer" id="trailer">
+    <a class="tr-face" href="https://www.youtube.com/watch?v=tCEGy8Ji3RE" target="_blank" rel="noopener" aria-label="Assistir ao trailer de Ato Sem Fim">
+      <img src="img/ato/capa.jpg" alt="" loading="lazy">
+      <span class="tr-play" aria-hidden="true"></span>
+      <span class="tr-lab">Trailer</span>
+    </a>
   </div>
   <div class="lb-bar">
     <h3>Lookbook de figurinos</h3>
@@ -573,6 +589,8 @@ const route=()=>{
 window.addEventListener("hashchange",route);
 route();
 
+const tr=document.querySelector("#trailer .tr-face");
+if(tr&&/github\.io$/.test(location.hostname)){tr.addEventListener("click",e=>{e.preventDefault();const f=document.createElement("iframe");f.src="https://www.youtube-nocookie.com/embed/tCEGy8Ji3RE?autoplay=1&rel=0";f.title="Trailer de Ato Sem Fim";f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;tr.replaceWith(f);});}
 const lb=document.getElementById("lb");
 lb.innerHTML=Array.from({length:18},(_,i)=>`<figure><img src="img/ato/lookbook-${String(i).padStart(2,"0")}.jpg" alt="${i?"Lookbook, cena "+i:"Capa do lookbook de figurinos"}" loading="${i<2?"eager":"lazy"}"></figure>`).join("");
 const items=[...lb.children],pos=document.getElementById("lb-pos");
